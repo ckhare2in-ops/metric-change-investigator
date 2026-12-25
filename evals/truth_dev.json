@@ -1,0 +1,1388 @@
+[
+ {
+  "id": "case_dev_001",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2018-04-02",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-04"
+   }
+  ],
+  "metric_before": 226498.8,
+  "metric_after": 94148.02
+ },
+ {
+  "id": "case_dev_002",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2018-01-22",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-03"
+   }
+  ],
+  "metric_before": 211303.09000000003,
+  "metric_after": 58291.31999999999
+ },
+ {
+  "id": "case_dev_003",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2017-07-03",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": null
+   }
+  ],
+  "metric_before": 106455.44,
+  "metric_after": 46766.24
+ },
+ {
+  "id": "case_dev_004",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": null
+   }
+  ],
+  "metric_before": 137458.27000000002,
+  "metric_after": 53293.51
+ },
+ {
+  "id": "case_dev_005",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 79225.18999999999
+ },
+ {
+  "id": "case_dev_006",
+  "kind": "volume_drop",
+  "metric": "revenue",
+  "week": "2017-05-29",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-08"
+   }
+  ],
+  "metric_before": 115255.87000000001,
+  "metric_after": 55388.85999999999
+ },
+ {
+  "id": "case_dev_007",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 863965.13
+ },
+ {
+  "id": "case_dev_008",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2017-05-29",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-01"
+   }
+  ],
+  "metric_before": 115255.87000000001,
+  "metric_after": 435056.11000000004
+ },
+ {
+  "id": "case_dev_009",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2018-07-09",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 156090.80000000002,
+  "metric_after": 535824.53
+ },
+ {
+  "id": "case_dev_010",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2017-10-02",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 142986.14,
+  "metric_after": 230912.58000000002
+ },
+ {
+  "id": "case_dev_011",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2017-11-27",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-03"
+   }
+  ],
+  "metric_before": 267373.33,
+  "metric_after": 484829.66000000003
+ },
+ {
+  "id": "case_dev_012",
+  "kind": "volume_spike",
+  "metric": "revenue",
+  "week": "2018-03-05",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "PR"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 227113.15000000002,
+  "metric_after": 272173.68000000005
+ },
+ {
+  "id": "case_dev_013",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2018-04-02",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_value",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 226498.8,
+  "metric_after": 413343.3368434155
+ },
+ {
+  "id": "case_dev_014",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2018-06-25",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_value",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 185508.59000000003,
+  "metric_after": 373011.9230060347
+ },
+ {
+  "id": "case_dev_015",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_value",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 137458.27000000002,
+  "metric_after": 244120.71419549157
+ },
+ {
+  "id": "case_dev_016",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_value",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 137458.27000000002,
+  "metric_after": 291442.6971647206
+ },
+ {
+  "id": "case_dev_017",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_value",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 559061.5583101179
+ },
+ {
+  "id": "case_dev_018",
+  "kind": "order_value",
+  "metric": "revenue",
+  "week": "2017-06-12",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "order_value",
+    "up": false,
+    "event_id": "EV-08"
+   }
+  ],
+  "metric_before": 101659.11,
+  "metric_after": 62724.48255280049
+ },
+ {
+  "id": "case_dev_019",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2017-06-05",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": "EV-03"
+   }
+  ],
+  "metric_before": 108364.70000000001,
+  "metric_after": 45853.96
+ },
+ {
+  "id": "case_dev_020",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2017-10-30",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 143030.34000000003,
+  "metric_after": 74941.89
+ },
+ {
+  "id": "case_dev_021",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2018-04-09",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 231300.38,
+  "metric_after": 78843.94
+ },
+ {
+  "id": "case_dev_022",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2017-10-09",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 153719.56,
+  "metric_after": 71055.81
+ },
+ {
+  "id": "case_dev_023",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2017-08-21",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 106659.41000000002,
+  "metric_after": 58394.170000000006
+ },
+ {
+  "id": "case_dev_024",
+  "kind": "cancellations",
+  "metric": "revenue",
+  "week": "2017-06-12",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "cancellations",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 101659.11,
+  "metric_after": 54654.33
+ },
+ {
+  "id": "case_dev_025",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-07-24",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.0335946248600224,
+  "metric_after": 0.45464725643896975
+ },
+ {
+  "id": "case_dev_026",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-09-18",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 0.05230125523012552,
+  "metric_after": 0.4916317991631799
+ },
+ {
+  "id": "case_dev_027",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-10-30",
+  "causes": [
+   {
+    "dims": {
+     "category": "garden_tools"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.06333333333333334,
+  "metric_after": 0.09
+ },
+ {
+  "id": "case_dev_028",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-06-05",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 0.028255528255528257,
+  "metric_after": 0.43243243243243246
+ },
+ {
+  "id": "case_dev_029",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-08-07",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.031833150384193196,
+  "metric_after": 0.5104281009879253
+ },
+ {
+  "id": "case_dev_030",
+  "kind": "slow_dispatch",
+  "metric": "late_rate",
+  "week": "2017-09-18",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SC"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.05230125523012552,
+  "metric_after": 0.07531380753138076
+ },
+ {
+  "id": "case_dev_031",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2017-05-22",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 0.03293807641633729,
+  "metric_after": 0.31620553359683795
+ },
+ {
+  "id": "case_dev_032",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2017-07-17",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SC"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-03"
+   }
+  ],
+  "metric_before": 0.033084311632870865,
+  "metric_after": 0.05869797225186766
+ },
+ {
+  "id": "case_dev_033",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2017-06-26",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "RJ"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.0339943342776204,
+  "metric_after": 0.08923512747875353
+ },
+ {
+  "id": "case_dev_034",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2018-07-23",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "BA"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-04"
+   }
+  ],
+  "metric_before": 0.0391304347826087,
+  "metric_after": 0.06335403726708075
+ },
+ {
+  "id": "case_dev_035",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "RJ"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 0.04842105263157895,
+  "metric_after": 0.10947368421052632
+ },
+ {
+  "id": "case_dev_036",
+  "kind": "slow_transit",
+  "metric": "late_rate",
+  "week": "2017-09-18",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "PR"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 0.05230125523012552,
+  "metric_after": 0.08158995815899582
+ },
+ {
+  "id": "case_dev_037",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2017-09-18",
+  "causes": [
+   {
+    "dims": {
+     "category": "computers_accessories"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-08"
+   }
+  ],
+  "metric_before": 4.178318135764944,
+  "metric_after": 4.095238095238095
+ },
+ {
+  "id": "case_dev_038",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2017-07-10",
+  "causes": [
+   {
+    "dims": {
+     "category": "cool_stuff"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 4.17017913593256,
+  "metric_after": 4.06059009483667
+ },
+ {
+  "id": "case_dev_039",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2017-07-10",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-04"
+   }
+  ],
+  "metric_before": 4.17017913593256,
+  "metric_after": 3.6991570073761855
+ },
+ {
+  "id": "case_dev_040",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2018-01-29",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "SP"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-03"
+   }
+  ],
+  "metric_before": 4.049748110831234,
+  "metric_after": 3.2197732997481108
+ },
+ {
+  "id": "case_dev_041",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2017-09-25",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 4.220833333333333,
+  "metric_after": 2.728125
+ },
+ {
+  "id": "case_dev_042",
+  "kind": "bad_reviews",
+  "metric": "avg_review",
+  "week": "2017-07-10",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "RS"
+    },
+    "driver": "order_experience",
+    "up": false,
+    "event_id": "EV-05"
+   }
+  ],
+  "metric_before": 4.17017913593256,
+  "metric_after": 4.056375131717598
+ },
+ {
+  "id": "case_dev_043",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2017-07-17",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": "EV-07"
+   }
+  ],
+  "metric_before": 4.1523859282479965,
+  "metric_after": 3.3657262277951934
+ },
+ {
+  "id": "case_dev_044",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2017-07-17",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "PR"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": "EV-05"
+   }
+  ],
+  "metric_before": 4.1523859282479965,
+  "metric_after": 4.0667014977359806
+ },
+ {
+  "id": "case_dev_045",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2018-07-23",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 4.29278728606357,
+  "metric_after": 3.9834963325183375
+ },
+ {
+  "id": "case_dev_046",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2017-09-18",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 4.178318135764944,
+  "metric_after": 3.858156028368794
+ },
+ {
+  "id": "case_dev_047",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2017-05-01",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 4.0932311621966795,
+  "metric_after": 3.272669220945083
+ },
+ {
+  "id": "case_dev_048",
+  "kind": "late_reviews",
+  "metric": "avg_review",
+  "week": "2017-09-25",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "credit_card"
+    },
+    "driver": "late_delivery",
+    "up": true,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 4.220833333333333,
+  "metric_after": 3.6234375
+ },
+ {
+  "id": "case_dev_049",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2018-04-16",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "SP",
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 234235.15,
+  "metric_after": 167660.26
+ },
+ {
+  "id": "case_dev_050",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP",
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 142878.7
+ },
+ {
+  "id": "case_dev_051",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2018-03-12",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP",
+     "customer_state": "SP"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 218291.16999999998,
+  "metric_after": 161513.34
+ },
+ {
+  "id": "case_dev_052",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2017-07-24",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP",
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": null
+   }
+  ],
+  "metric_before": 110876.33000000002,
+  "metric_after": 67653.0
+ },
+ {
+  "id": "case_dev_053",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP",
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": null
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 153571.64
+ },
+ {
+  "id": "case_dev_054",
+  "kind": "two_dimension",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SP",
+     "payment_type": "credit_card"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-07"
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 177363.57
+ },
+ {
+  "id": "case_dev_055",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2018-04-16",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": "EV-07"
+   }
+  ],
+  "metric_before": 234235.15,
+  "metric_after": 189704.04
+ },
+ {
+  "id": "case_dev_056",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2017-10-30",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": null
+   }
+  ],
+  "metric_before": 143030.34000000003,
+  "metric_after": 110361.18000000001
+ },
+ {
+  "id": "case_dev_057",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2018-04-23",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": "EV-01"
+   }
+  ],
+  "metric_before": 236479.38,
+  "metric_after": 147325.95
+ },
+ {
+  "id": "case_dev_058",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2017-07-24",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 110876.33000000002,
+  "metric_after": 66149.26999999999
+ },
+ {
+  "id": "case_dev_059",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2018-06-04",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 204051.29,
+  "metric_after": 117740.5
+ },
+ {
+  "id": "case_dev_060",
+  "kind": "broad",
+  "metric": "revenue",
+  "week": "2017-09-25",
+  "causes": [
+   {
+    "dims": {},
+    "driver": "broad_based",
+    "up": false,
+    "event_id": "EV-10"
+   }
+  ],
+  "metric_before": 145486.36000000002,
+  "metric_after": 76923.13
+ },
+ {
+  "id": "case_dev_061",
+  "kind": "two_causes",
+  "metric": "late_rate",
+  "week": "2017-07-31",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "PR"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   },
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-12"
+   }
+  ],
+  "metric_before": 0.033542976939203356,
+  "metric_after": 0.11740041928721175
+ },
+ {
+  "id": "case_dev_062",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2017-10-16",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "SC"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": null
+   },
+   {
+    "dims": {
+     "seller_id": "53243585a1d6dc2643021fd1853d8905"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 163576.04,
+  "metric_after": 201260.19
+ },
+ {
+  "id": "case_dev_063",
+  "kind": "two_causes",
+  "metric": "late_rate",
+  "week": "2017-05-29",
+  "causes": [
+   {
+    "dims": {
+     "category": "cool_stuff"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": "EV-13"
+   },
+   {
+    "dims": {
+     "customer_state": "SP"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-02"
+   }
+  ],
+  "metric_before": 0.03,
+  "metric_after": 0.2775
+ },
+ {
+  "id": "case_dev_064",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "PR"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-09"
+   },
+   {
+    "dims": {
+     "seller_id": "7c67e1448b00f6e969d365cea6b010ab"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-04"
+   }
+  ],
+  "metric_before": 137458.27000000002,
+  "metric_after": 198145.84999999998
+ },
+ {
+  "id": "case_dev_065",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2018-02-19",
+  "causes": [
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-01"
+   },
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 209232.86,
+  "metric_after": 443704.75
+ },
+ {
+  "id": "case_dev_066",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2018-05-14",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "MG"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-01"
+   },
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-08"
+   }
+  ],
+  "metric_before": 258678.16999999998,
+  "metric_after": 434024.64
+ },
+ {
+  "id": "case_dev_067",
+  "kind": "two_causes",
+  "metric": "late_rate",
+  "week": "2017-10-23",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": "EV-10"
+   },
+   {
+    "dims": {
+     "seller_state": "RJ"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 0.04842105263157895,
+  "metric_after": 0.11789473684210526
+ },
+ {
+  "id": "case_dev_068",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2017-06-05",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-10"
+   },
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-06"
+   }
+  ],
+  "metric_before": 108364.70000000001,
+  "metric_after": 163419.04
+ },
+ {
+  "id": "case_dev_069",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2018-03-12",
+  "causes": [
+   {
+    "dims": {
+     "customer_state": "RS"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-04"
+   },
+   {
+    "dims": {
+     "category": "sports_leisure"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-14"
+   }
+  ],
+  "metric_before": 218291.16999999998,
+  "metric_after": 322470.52
+ },
+ {
+  "id": "case_dev_070",
+  "kind": "two_causes",
+  "metric": "late_rate",
+  "week": "2017-08-07",
+  "causes": [
+   {
+    "dims": {
+     "category": "cool_stuff"
+    },
+    "driver": "seller_dispatch",
+    "up": true,
+    "event_id": null
+   },
+   {
+    "dims": {
+     "seller_state": "SC"
+    },
+    "driver": "carrier_transit",
+    "up": true,
+    "event_id": "EV-12"
+   }
+  ],
+  "metric_before": 0.031833150384193196,
+  "metric_after": 0.09549945115257959
+ },
+ {
+  "id": "case_dev_071",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2017-10-30",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "BA"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": null
+   },
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": false,
+    "event_id": "EV-09"
+   }
+  ],
+  "metric_before": 143030.34000000003,
+  "metric_after": 111254.88
+ },
+ {
+  "id": "case_dev_072",
+  "kind": "two_causes",
+  "metric": "revenue",
+  "week": "2017-11-06",
+  "causes": [
+   {
+    "dims": {
+     "seller_state": "MG"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": "EV-04"
+   },
+   {
+    "dims": {
+     "payment_type": "boleto"
+    },
+    "driver": "order_volume",
+    "up": true,
+    "event_id": null
+   }
+  ],
+  "metric_before": 158179.59,
+  "metric_after": 255152.81
+ }
+]
